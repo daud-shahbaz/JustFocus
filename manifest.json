@@ -1,0 +1,14 @@
+{
+    "name": "Just Focus",
+    "description": "Track your time on the internet",
+    "version": "1.0",
+    "manifest_version": 3,
+    "permissions": ["tabs", "storage", "idle", "alarms"],
+    "action": {
+        "default_popup": "popup.html",
+        "default_icon": "icon.png"
+    },
+    "background": {
+        "service_worker": "background.js"
+    }
+}
